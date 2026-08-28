@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7fb">
+  <title>A Little Surprise For You 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="particles" aria-hidden="true"></div>
+
+  <button id="musicBtn" class="music-btn" type="button" aria-label="تشغيل الموسيقى">🎵 <span>Music</span></button>
+
+  <main>
+    <section id="hero" class="section hero-section active">
+      <div class="soft-glow glow-one"></div>
+      <div class="soft-glow glow-two"></div>
+      <div class="hero-card glass">
+        <div class="tiny-bow">🎀</div>
+        <p id="heroLine" class="eyebrow">Hey you... 👀</p>
+        <h1 id="heroTitle">عندي حاجة صغيرة ليكِ 🎁</h1>
+        <p class="subtle">بس قبل ما نبدأ... افتحيها بنفسك.</p>
+        <button id="openSurprise" class="primary-btn" type="button">افتحي المفاجأة ✨</button>
+      </div>
+    </section>
+
+    <section id="birthday" class="section">
+      <div class="section-inner">
+        <div class="cake-wrap" id="cake">
+          <div class="cake-glow"></div>
+          <div class="candles">
+            <button class="candle" type="button" aria-label="شمعة"><span class="flame"></span></button>
+            <button class="candle" type="button" aria-label="شمعة"><span class="flame"></span></button>
+            <button class="candle" type="button" aria-label="شمعة"><span class="flame"></span></button>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-body"><span></span><span></span><span></span></div>
+          <div class="plate"></div>
+        </div>
+
+        <h2>Happy Birthday 🎂❤️</h2>
+        <p class="lead">اليوم موش يوم عادي...<br>اليوم اليوم اللي لازم فيه تبتسمي أكثر من أي يوم.</p>
+
+        <button id="blowCandles" class="primary-btn" type="button">اضغطي على الشموع 🕯️</button>
+
+        <div id="wishBox" class="hidden reveal-box">
+          <p>يلا... تمني أمنية 🤍</p>
+          <button id="toMessage" class="secondary-btn" type="button">عندي حاجة أخرى ليكِ 👀</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="message" class="section quiet-section">
+      <div class="section-inner">
+        <p class="eyebrow">من القلب، ليكِ 🤍</p>
+        <div class="letter glass">
+          <div class="letter-mark">✦</div>
+          <div id="letterText" class="letter-text"></div>
+        </div>
+        <button id="toMemories" class="secondary-btn hidden" type="button">نكمّل؟ 📸</button>
+      </div>
+    </section>
+
+    <section id="memories" class="section">
+      <div class="section-inner wide">
+        <p class="eyebrow">ذكريات صغيرة، معناها كبير</p>
+        <h2>شوية حاجات حلوة لازم تتذكريها 📸</h2>
+
+        <div class="polaroid-grid">
+          <article class="polaroid"><div class="photo-placeholder">صورتك هنا<br>♡</div><p>هنا كانت الضحكة من القلب 😂</p></article>
+          <article class="polaroid"><div class="photo-placeholder">صورتك هنا<br>✦</div><p>وهنا بدأت ذكرى حلوة 🤍</p></article>
+          <article class="polaroid"><div class="photo-placeholder">صورتك هنا<br>🎀</div><p>وهذي من اللحظات اللي ما تتنساش.</p></article>
+          <article class="polaroid"><div class="photo-placeholder">صورتك هنا<br>☁</div><p>تفاصيل بسيطة... بس غالية.</p></article>
+          <article class="polaroid"><div class="photo-placeholder">صورتك هنا<br>♡</div><p>لحظة تستاهل تبقى في الذاكرة.</p></article>
+          <article class="polaroid"><div class="photo-placeholder">صورتك هنا<br>✿</div><p>وأكيد الجاي أحلى.</p></article>
+        </div>
+
+        <button id="toGifts" class="primary-btn" type="button">عندي لكِ اختيار صغير 🎁</button>
+      </div>
+    </section>
+
+    <section id="gifts" class="section quiet-section">
+      <div class="section-inner">
+        <p class="eyebrow">آخر الاختيارات قبل المفاجأة</p>
+        <h2>اختاري هديتك 🎁</h2>
+        <p class="subtle">اختاري صندوقًا واحدًا... كل واحد يخبي كلمة مختلفة.</p>
+
+        <div class="gift-grid">
+          <button class="gift" data-message="هدية صغيرة، بس معها أمنية كبيرة: تكون أيامك الجاية ألطف وأجمل. 🤍" type="button">
+            <span>🎁</span><small>الهدية الأولى</small>
+          </button>
+          <button class="gift" data-message="في ناس وجودهم وحده يخلي اليوم أحلى... وأنتِ من الناس هاذم. 🎀" type="button">
+            <span>🎀</span><small>الهدية الثانية</small>
+          </button>
+          <button class="gift" data-message="مفاجأة... أنتِ تستحقين كل الأشياء الحلوة ❤️" type="button">
+            <span>💗</span><small>الهدية الثالثة</small>
+          </button>
+        </div>
+
+        <div id="giftReveal" class="hidden gift-reveal glass"></div>
+        <button id="toFinal" class="secondary-btn hidden" type="button">آخر حاجة... 👀</button>
+      </div>
+    </section>
+
+    <section id="final" class="section final-section">
+      <div class="final-inner">
+        <p class="eyebrow">آخر حاجة...</p>
+        <h2 id="finalOne">ما نحبش عيد ميلادك يعدي كيما أي يوم.</h2>
+        <p id="finalTwo" class="final-text hidden">لذلك...<br>هذه المساحة كلها معمولة مخصوص ليكِ. ❤️</p>
+        <button id="finalBtn" class="primary-btn hidden" type="button">اضغطي هنا ✨</button>
+
+        <div id="finalMessage" class="final-message hidden">
+          <div class="big-heart">♡</div>
+          <h2>عيد ميلاد سعيد يا مميزة 🤍</h2>
+          <p>أتمنى سنتك الجديدة تكون مليانة راحة، ضحك، لحظات حلوة، وأشياء تخليكِ فخورة بنفسك.</p>
+          <p>خلي اليوم هذا يذكّرك دائمًا إنك تستحقين الفرح. 🎀</p>
+          <button id="restart" class="secondary-btn" type="button">من البداية ↺</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="music" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
